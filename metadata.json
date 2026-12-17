@@ -1,0 +1,6 @@
+{
+  "name": "LabelLens",
+  "description": "AI Packaged Food & Allergen Scanner tailored for Indian packaged snacks and school canteen audits.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
